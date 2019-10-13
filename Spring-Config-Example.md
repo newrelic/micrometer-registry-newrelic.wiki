@@ -1,4 +1,4 @@
-```
+```java
 import com.newrelic.telemetry.Attributes;
 import io.micrometer.NewRelicRegistryConfig;
 import io.micrometer.core.instrument.config.MeterFilter;
