@@ -42,6 +42,12 @@ public class NewRelicMetricsExportAutoConfiguration {
       public Duration step() {
         return Duration.ofSeconds(5);
       }
+
+      @Override
+      public String serviceName() {
+        return "My Service Name";
+      }
+
     };
   }
 
@@ -52,7 +58,6 @@ public class NewRelicMetricsExportAutoConfiguration {
         NewRelicRegistry.builder(config)
             .commonAttributes(
                 new Attributes()
-                    .put("appName", "My App Name Goes Here")
                     .put("host", InetAddress.getLocalHost().getHostName()))
             .build();
     newRelicRegistry.config().meterFilter(MeterFilter.ignoreTags("plz_ignore_me"));
