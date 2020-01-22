@@ -52,6 +52,11 @@ public class NewRelicMetricsExportAutoConfiguration {
       public Duration step() {
         return Duration.ofSeconds(5);
       }
+
+      @Override
+      public String serviceName() {
+        return "SpringBootMetricsSample";
+      }
     };
   }
 
@@ -70,7 +75,6 @@ public class NewRelicMetricsExportAutoConfiguration {
             .httpSender(httpSender)
             .commonAttributes(
                 new Attributes()
-                    .put("appName", "SpringBootMetricsSample")
                     .put("host", InetAddress.getLocalHost().getHostName()))
             .build();
     newRelicRegistry.config().meterFilter(MeterFilter.ignoreTags("plz_ignore_me"));
