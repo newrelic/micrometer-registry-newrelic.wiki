@@ -1,9 +1,9 @@
 ```java
 import com.newrelic.telemetry.Attributes;
-import io.micrometer.NewRelicRegistryConfig;
 import io.micrometer.core.instrument.config.MeterFilter;
 import io.micrometer.core.instrument.util.NamedThreadFactory;
-import io.micrometer.newrelic.NewRelicRegistry;
+import com.newrelic.telemetry.micrometer.NewRelicRegistry;
+import com.newrelic.telemetry.micrometer.NewRelicRegistryConfig;
 import java.net.InetAddress;
 import java.net.UnknownHostException;
 import java.time.Duration;
