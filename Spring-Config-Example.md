@@ -48,6 +48,12 @@ public class NewRelicMetricsExportAutoConfiguration {
         return "My Service Name";
       }
 
+      // Only use this method if you need to override the default URI.
+      // @Override
+      // public String uri() {
+      //   return "https://metric-api.eu.newrelic.com/metric/v1";
+      // }
+
     };
   }
 
