@@ -54,6 +54,12 @@ public class NewRelicMetricsExportAutoConfiguration {
       //   return "https://metric-api.eu.newrelic.com/metric/v1";
       // }
 
+      // Turn on "audit mode" in the underlying New Relic Telemetry SDK. This will log all data sent to
+      // the New Relic APIs. Be aware that if there is sensitive information in the data being sent that
+      // it will be sent to wherever the Telemetry SDK logs are configured to go.
+      // public boolean enableAuditMode() {
+      //   return true;
+      // }
     };
   }
 
